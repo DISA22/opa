@@ -108,7 +108,7 @@ public class Main {
             if (n % delitel == 0) {
                 System.out.println("Делитель: " + delitel);
             }
-        }
+        }ав
 
     }
 }
